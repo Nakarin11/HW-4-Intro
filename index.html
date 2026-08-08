@@ -1,0 +1,488 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>แบบฟอร์มรับสมัครนักศึกษาใหม่</title>
+
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+    <div class="container">
+        
+        <div class="header">
+            <h1>แบบฟอร์มรับสมัครนักศึกษาใหม่</h1>
+            <p>กรุณากรอกข้อมูลให้ครบถ้วนและถูกต้อง</p>
+        </div>
+
+        <form action="#" method="post" enctype="multipart/form-data">
+
+            <section class="form-section">
+                <h2>ข้อมูลการสมัคร</h2>
+
+                <div class="form-grid">
+
+                    <div class="form-group">
+                        <label for="faculty">คณะ / วิทยาลัย</label>
+                        <input type="text" id="faculty" name="faculty"
+                               placeholder="กรอกชื่อคณะ / วิทยาลัย" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="major">สาขาวิชา</label>
+                        <select id="major" name="major" required>
+                            <option value="">-- เลือกสาขาวิชา --</option>
+                            <option value="IT">IT - เทคโนโลยีสารสนเทศ</option>
+                            <option value="ITI">ITI - เทคโนโลยีสารสนเทศ</option>
+                            <option value="ITT">ITT - เทคโนโลยีสารสนเทศและการสื่อสาร</option>
+                            <option value="INE">INE - วิศวกรรมสารสนเทศ</option>
+                            <option value="INET">INET - เทคโนโลยีอินเทอร์เน็ต</option>
+                        </select>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="admission-year">ปีการศึกษา</label>
+                        <select id="admission-year" name="admission_year" required>
+                            <option value="">-- เลือกปีการศึกษา --</option>
+                            <option value="2569">2569</option>
+                            <option value="2570">2570</option>
+                            <option value="2571">2571</option>
+                        </select>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="application-type">ประเภทการสมัคร</label>
+                        <select id="application-type" name="application_type" required>
+                            <option value="">-- เลือกประเภท --</option>
+                            <option value="normal">รอบปกติ</option>
+                            <option value="quota">โควตา</option>
+                            <option value="portfolio">Portfolio</option>
+                            <option value="direct">รับตรง</option>
+                        </select>
+                    </div>
+
+                </div>
+            </section>
+
+            <section class="form-section">
+                <h2>รูปถ่ายผู้สมัคร</h2>
+
+                <div class="photo-upload">
+                    <div class="photo-preview">
+                        <span>รูปภาพ</span>
+                    </div>
+
+                    <div>
+                        <label for="photo">แนบรูปภาพ</label>
+                        <input type="file"
+                               id="photo"
+                               name="photo"
+                               accept="image/png, image/jpeg, image/jpg"
+                               required>
+
+                        <p class="help-text">
+                            รองรับไฟล์ JPG, JPEG, PNG
+                        </p>
+                    </div>
+                </div>
+            </section>
+
+            <section class="form-section">
+                <h2>ข้อมูลส่วนตัว</h2>
+
+                <div class="form-grid">
+
+                    <div class="form-group">
+                        <label for="prefix">คำนำหน้าชื่อ</label>
+                        <select id="prefix" name="prefix" required>
+                            <option value="">-- เลือก --</option>
+                            <option value="นาย">นาย</option>
+                            <option value="นางสาว">นางสาว</option>
+                            <option value="นาง">นาง</option>
+                        </select>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="firstname">ชื่อ</label>
+                        <input type="text"
+                               id="firstname"
+                               name="firstname"
+                               placeholder="กรอกชื่อ"
+                               required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="lastname">นามสกุล</label>
+                        <input type="text"
+                               id="lastname"
+                               name="lastname"
+                               placeholder="กรอกนามสกุล"
+                               required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="nickname">ชื่อเล่น</label>
+                        <input type="text"
+                               id="nickname"
+                               name="nickname"
+                               placeholder="กรอกชื่อเล่น">
+                    </div>
+
+                    <div class="form-group">
+                        <label for="id-card">เลขบัตรประชาชน</label>
+                        <input type="text"
+                               id="id-card"
+                               name="id_card"
+                               maxlength="13"
+                               placeholder="เลขบัตรประชาชน 13 หลัก"
+                               required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="birthdate">วันเกิด</label>
+                        <input type="date"
+                               id="birthdate"
+                               name="birthdate"
+                               required>
+                    </div>
+
+                    <div class="form-group">
+                        <label>เพศ</label>
+
+                        <div class="radio-group">
+                            <label>
+                                <input type="radio"
+                                       name="gender"
+                                       value="male"
+                                       required>
+                                ชาย
+                            </label>
+
+                            <label>
+                                <input type="radio"
+                                       name="gender"
+                                       value="female">
+                                หญิง
+                            </label>
+
+                            <label>
+                                <input type="radio"
+                                       name="gender"
+                                       value="other">
+                                อื่น ๆ
+                            </label>
+                        </div>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="nationality">สัญชาติ</label>
+                        <input type="text"
+                               id="nationality"
+                               name="nationality"
+                               value="ไทย">
+                    </div>
+
+                    <div class="form-group">
+                        <label for="religion">ศาสนา</label>
+                        <select id="religion" name="religion">
+                            <option value="">-- เลือก --</option>
+                            <option value="buddhism">พุทธ</option>
+                            <option value="christian">คริสต์</option>
+                            <option value="islam">อิสลาม</option>
+                            <option value="other">อื่น ๆ</option>
+                        </select>
+                    </div>
+
+                </div>
+            </section>
+
+            <section class="form-section">
+                <h2>ข้อมูลพื้นฐานด้านร่างกาย</h2>
+
+                <div class="form-grid">
+
+                    <div class="form-group">
+                        <label for="weight">น้ำหนัก (กิโลกรัม)</label>
+                        <input type="number"
+                               id="weight"
+                               name="weight"
+                               min="1"
+                               max="300"
+                               step="0.1"
+                               placeholder="เช่น 65.5"
+                               required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="height">ส่วนสูง (เซนติเมตร)</label>
+                        <input type="number"
+                               id="height"
+                               name="height"
+                               min="50"
+                               max="250"
+                               step="0.1"
+                               placeholder="เช่น 175"
+                               required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="blood-group">หมู่เลือด</label>
+                        <select id="blood-group" name="blood_group">
+                            <option value="">-- เลือกหมู่เลือด --</option>
+                            <option value="A">A</option>
+                            <option value="B">B</option>
+                            <option value="AB">AB</option>
+                            <option value="O">O</option>
+                        </select>
+                    </div>
+
+                </div>
+            </section>
+
+            <section class="form-section">
+                <h2>ข้อมูลที่อยู่</h2>
+
+                <div class="form-grid">
+
+                    <div class="form-group full-width">
+                        <label for="address">ที่อยู่</label>
+                        <textarea id="address"
+                                  name="address"
+                                  rows="3"
+                                  placeholder="บ้านเลขที่ หมู่ ถนน ซอย"></textarea>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="province">จังหวัด</label>
+                        <input type="text"
+                               id="province"
+                               name="province"
+                               placeholder="กรอกจังหวัด"
+                               required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="district">อำเภอ / เขต</label>
+                        <input type="text"
+                               id="district"
+                               name="district"
+                               placeholder="กรอกอำเภอ / เขต"
+                               required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="subdistrict">ตำบล / แขวง</label>
+                        <input type="text"
+                               id="subdistrict"
+                               name="subdistrict"
+                               placeholder="กรอกตำบล / แขวง"
+                               required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="zipcode">รหัสไปรษณีย์</label>
+                        <input type="text"
+                               id="zipcode"
+                               name="zipcode"
+                               maxlength="5"
+                               placeholder="เช่น 10110"
+                               required>
+                    </div>
+
+                </div>
+            </section>
+
+            <section class="form-section">
+                <h2>ข้อมูลการติดต่อ</h2>
+
+                <div class="form-grid">
+
+                    <div class="form-group">
+                        <label for="phone">เบอร์โทรศัพท์</label>
+                        <input type="tel"
+                               id="phone"
+                               name="phone"
+                               placeholder="08X-XXX-XXXX"
+                               required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="email">อีเมล</label>
+                        <input type="email"
+                               id="email"
+                               name="email"
+                               placeholder="example@email.com"
+                               required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="line">Line ID</label>
+                        <input type="text"
+                               id="line"
+                               name="line"
+                               placeholder="กรอก Line ID">
+                    </div>
+
+                </div>
+            </section>
+
+            <section class="form-section">
+                <h2>ข้อมูลการศึกษาเดิม</h2>
+
+                <div class="form-grid">
+
+                    <div class="form-group">
+                        <label for="school">สถานศึกษาที่จบ</label>
+                        <input type="text"
+                               id="school"
+                               name="school"
+                               placeholder="ชื่อโรงเรียน / วิทยาลัย"
+                               required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="education-level">วุฒิการศึกษา</label>
+                        <select id="education-level"
+                                name="education_level"
+                                required>
+                            <option value="">-- เลือกวุฒิการศึกษา --</option>
+                            <option value="m3">มัธยมศึกษาปีที่ 3</option>
+                            <option value="m6">มัธยมศึกษาปีที่ 6</option>
+                            <option value="vocational">ปวช.</option>
+                            <option value="high-vocational">ปวส.</option>
+                            <option value="other">อื่น ๆ</option>
+                        </select>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="gpa">เกรดเฉลี่ยสะสม (GPA)</label>
+                        <input type="number"
+                               id="gpa"
+                               name="gpa"
+                               min="0"
+                               max="4"
+                               step="0.01"
+                               placeholder="เช่น 3.25">
+                    </div>
+
+                    <div class="form-group">
+                        <label for="graduation-year">ปีที่จบการศึกษา</label>
+                        <input type="number"
+                               id="graduation-year"
+                               name="graduation_year"
+                               placeholder="เช่น 2569">
+                    </div>
+
+                </div>
+            </section>
+
+            <section class="form-section">
+                <h2>ข้อมูลผู้ปกครอง / ผู้ติดต่อฉุกเฉิน</h2>
+
+                <div class="form-grid">
+
+                    <div class="form-group">
+                        <label for="parent-name">ชื่อ - นามสกุล</label>
+                        <input type="text"
+                               id="parent-name"
+                               name="parent_name"
+                               placeholder="ชื่อ - นามสกุลผู้ปกครอง"
+                               required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="relationship">ความสัมพันธ์</label>
+                        <select id="relationship" name="relationship">
+                            <option value="">-- เลือก --</option>
+                            <option value="father">บิดา</option>
+                            <option value="mother">มารดา</option>
+                            <option value="guardian">ผู้ปกครอง</option>
+                            <option value="relative">ญาติ</option>
+                        </select>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="parent-phone">เบอร์โทรศัพท์</label>
+                        <input type="tel"
+                               id="parent-phone"
+                               name="parent_phone"
+                               placeholder="08X-XXX-XXXX"
+                               required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="parent-occupation">อาชีพ</label>
+                        <input type="text"
+                               id="parent-occupation"
+                               name="parent_occupation"
+                               placeholder="อาชีพผู้ปกครอง">
+                    </div>
+
+                </div>
+            </section>
+
+            <section class="form-section">
+                <h2>ข้อมูลเพิ่มเติม</h2>
+
+                <div class="form-group">
+                    <label for="reason">
+                        เหตุผลที่สนใจสมัครเรียนสาขานี้
+                    </label>
+
+                    <textarea id="reason"
+                              name="reason"
+                              rows="5"
+                              placeholder="กรุณาระบุเหตุผลที่สนใจสมัครเรียน"></textarea>
+                </div>
+
+                <div class="form-group">
+                    <label for="additional-info">
+                        ข้อมูลเพิ่มเติม
+                    </label>
+
+                    <textarea id="additional-info"
+                              name="additional_info"
+                              rows="4"
+                              placeholder="ข้อมูลอื่น ๆ ที่ต้องการแจ้ง"></textarea>
+                </div>
+            </section>
+
+            <section class="form-section agreement">
+
+                <label class="checkbox">
+                    <input type="checkbox"
+                           name="agreement"
+                           required>
+
+                    <span>
+                        ข้าพเจ้าขอรับรองว่าข้อมูลที่กรอกในแบบฟอร์มนี้
+                        เป็นข้อมูลจริงและถูกต้องทุกประการ
+                    </span>
+                </label>
+
+            </section>
+
+            <div class="form-actions">
+
+                <button type="reset" class="btn btn-reset">
+                    ล้างข้อมูล
+                </button>
+
+                <button type="submit" class="btn btn-submit">
+                    ส่งใบสมัคร
+                </button>
+
+            </div>
+
+        </form>
+
+        <footer>
+            <p>ระบบรับสมัครนักศึกษาใหม่</p>
+        </footer>
+
+    </div>
+
+</body>
+</html>
